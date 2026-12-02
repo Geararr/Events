@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gear/Programming/CPP/EventHeader/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
